@@ -1,0 +1,67 @@
+.pre-continer {
+    margin: auto;
+    max-width: 80%;
+    width: 80%;
+    position: relative;
+}
+
+.container {
+    max-width: 100%;
+    transition: filter 0.3s ease;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    max-width: 100%;
+    padding: 26px;
+    margin: 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    font-size: 32pt;
+}
+
+button {
+    width: 100%;
+    max-width: 100%;
+    padding: 24px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: none;
+    background-color: #5cb85c;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 40pt;
+    font-weight: 600;
+}
+
+.hidden {
+    display: none;
+    /* Сокрытие элемента */
+}
+
+.headerstyle {
+    max-width: 100%;
+    border-radius: 10px 10px 0px 0px;
+    padding: 10px;
+    text-align: center;
+    background-color: #f7b800;
+    border-radius: 10, 10, 0, 0;
+}
+
+.headerstyle h2,
+h4 {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    color: #ffffff;
+}
+
+.headerstyle h4 {
+    margin-top: 5px;
+}
+
+.formstyle {
+    margin: 10px 20px 0px 20px;
+}

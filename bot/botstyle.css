@@ -1,0 +1,87 @@
+.pre-continer {
+    max-width: 100%;
+    /* margin: auto; */
+    position: relative; /* Чтобы children могли позиционироваться относительно родителя */
+}
+
+.container {
+    max-width: 100%;
+    /* margin: auto; */
+    background-color: white;
+    transition: filter 0.3s ease; /* Анимация размытия */
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: none;
+    background-color: #5cb85c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #f7b800;
+}
+
+.success-message {
+    max-width: 100%;
+    position: absolute; /* Для абсолютного позиционирования */
+    top: 50%; /* Центрируем вертикально */
+    left: 50%; /* Центрируем горизонтально */
+    transform: translate(-50%, -50%); /* Сдвигаем на половину ширины и высоты */
+    width: 80%; /* Задаем ширину 100% от контейнера */
+    text-align: center; /* Текст по центру */
+    padding: 30px;
+    background-color: rgb(255 255 255);
+    border-radius: 10px;
+    z-index: 1;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+    display: none; /* Сокрытие элемента */
+}
+
+.blur {
+    filter: blur(5px); /* Эффект размытия */
+}
+
+.headerstyle {
+    max-width: 100%;
+    border-radius: 10px 10px 0px 0px;
+    padding: 10px;
+    text-align: center;
+    background-color: #f7b800;
+    border-radius: 10, 10, 0, 0;
+}
+
+.headerstyle h2, h4 {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    color: #ffffff;
+}
+
+.headerstyle h4 {
+    margin-top: 5px;
+}
+
+
+.formstyle {
+    margin: 10px 20px 0px 20px;;
+}
